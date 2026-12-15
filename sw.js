@@ -1,4 +1,5 @@
 // Mira (UTAC): funcionament fora de línia. Serveix la còpia desada a l'instant i l'actualitza en segon pla.
+// El manifest té un id absolut i propi (/mirastudio/): amb "./" totes les apps de utacub.github.io compartien l'id https://utacub.github.io/ i el sistema les confonia.
 const APP='mirastudio',V=APP+'-a0df48fa47';
 const CORE=["./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
